@@ -3,7 +3,7 @@
     border: 1px solid black;
     margin: 1%;
 }
-#resultado {
+.resultado {
     width: 90%;
     padding: 1%;
     border: 1px solid black;
@@ -15,4 +15,14 @@
     grid-template-columns: repeat(2, 1fr);
     justify-content: center;
     justify-items: center;
+}
+.logo-time {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+.apagar {
+    width: fit-content;
+    padding: 5px 15px;
+    cursor: pointer;
 }
