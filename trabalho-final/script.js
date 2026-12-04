@@ -9,6 +9,19 @@ $(document).ready(function(){
         let conferencia = $("#conferencia").val();
         let arquivo = $("#logo")[0].files[0];
 
+        let duplicado = false;
+
+        $(".resultado h3").each(function(){
+            if($(this).text().toLowerCase() == time.toLowerCase()){
+                duplicado = true;
+            }
+        });
+
+        if(duplicado){
+            alert("Este time já foi adicionado!");
+            return;
+        }
+
         let resultado = $("<div>").addClass("resultado");
 
         resultado.append("<h3>" + time + "</h3>");
@@ -16,6 +29,7 @@ $(document).ready(function(){
         resultado.append("<p>Ano de Fundação: " + ano + "</p>");
         resultado.append("<p>Superbowls: " + superbowls + "</p>");
         resultado.append("<p>Conferência: " + conferencia + "</p>");
+        
         resultado.attr("data-conferencia", conferencia);
 
         if (arquivo) {
